@@ -13,4 +13,4 @@ The entry point for the form is a component which takes a VgFormModel as an inpu
 ### Property definitions
 | Property | Description|
 |----------|------------|
-| ` name ` | Translates into the name tag in html. This property needs to be `unique` in the DOM and is `required` |
+|  `name`  | Translates into the name tag in html. This property needs to be `unique` in the DOM and is `required` |
