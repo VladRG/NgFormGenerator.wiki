@@ -1,1 +1,2 @@
-Welcome to the NgFormGenerator wiki!
+# NgFormGenerator Documentation
+* [Installation Guide](https://github.com/VladRG/NgFormGenerator)
