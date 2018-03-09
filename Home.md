@@ -2,8 +2,12 @@
 ## About
 NgFormGenerator is an npm package for Angular 2+ projects which can be used to create forms from JSON objects.
 You can also create your form from code using the models that this package provides.
-## Dependencies
-The following packages are installed alongside the NgFormGenerator
+## Installation & dependencies
+To install NgFormGenerator use the following command:
+```npm
+npm install --save vg-form-generator
+```
+Alongside vg-form-generator, the following dependencies will be installed.
 ```npm
 npm install --save font-awesome
 npm install --save @ng-bootstrap/ng-bootstrap
