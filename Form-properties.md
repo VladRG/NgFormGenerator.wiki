@@ -15,5 +15,5 @@ The entry point for the form is a component which takes a VgFormModel as an inpu
 |----------|------------|
 |`name`| Translates into the name tag in html. This property needs to be `unique` in the DOM and is `required` |
 |method| The HTTP method (GET/POST) that this form has. Defaults to `GET`|
-|url| The URL that this form will call on submit. If the URL is null, If the `url' property is empty, submitting the form will call the `submit` function in the FormModel|
-|submit| A callback function in case you do not wish to use an URL. The FormModel object is passed as a parameter| 
+|url| The URL that this form will call on submit. If the URL is null, If the `url` property is empty, submitting the form will call the `submit` function in the FormModel|
+|submit| A callback function in case you do not wish to use an URL. The FormModel object is passed as a parameter. In this case, the `url` property must be empty or the callback will not get called.| 
