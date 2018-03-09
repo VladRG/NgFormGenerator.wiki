@@ -13,3 +13,9 @@ npm install --save font-awesome
 npm install --save @ng-bootstrap/ng-bootstrap
 npm install --save bootstrap@^4.0.0
 ```
+Furthermore, you need to add bootstrap and font-awesome into your project.
+Add the following import statements at the top of your app/styles.css file.
+```css
+@import "~bootstrap/dist/css/bootstrap.min.css";
+@import "~font-awesome/css/font-awesome.css";
+```
