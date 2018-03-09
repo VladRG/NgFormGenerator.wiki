@@ -28,6 +28,7 @@ import { VgFormGeneratorModule } from 'vg-form-generator';
 @NgModule({
   declarations: [
     AppComponent
+    // your other components
   ],
   imports: [
     BrowserModule,
