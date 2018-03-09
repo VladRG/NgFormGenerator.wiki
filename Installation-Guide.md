@@ -37,3 +37,4 @@ import { VgFormGeneratorModule } from 'vg-form-generator';
 })
 export class AppModule { }
 ```
+I recommend you import the VgFormGeneratorModule into your AppSharedModule (if you follow this pattern) and then import the AppSharedModule into your AppModule.
